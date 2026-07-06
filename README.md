@@ -101,13 +101,6 @@ The prediction is generated instantly after submitting the required information.
 
 ---
 
-## 📸 Application Preview
-
-![Home Page](images/Home.png)
-
-![Prediction Result](images/result.png)
-
-
 ## 👨‍💻 Author
 
 **Yekta Ahmadifar**
